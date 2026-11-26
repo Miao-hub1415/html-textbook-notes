@@ -446,8 +446,8 @@ del.tc-del, ins.tc-ins { box-shadow: none; }
 .tc-del .tc-badge { background: var(--red); }
 .tc-selected { outline: 3px solid var(--ochre); outline-offset: 2px; border-radius: 3px; }
 
-/* 审阅条 */
-.review-bar { position: fixed; right: 18px; bottom: 18px; z-index: 999;
+/* 审阅条（上移，避免与 .cmt-dock 重叠） */
+.review-bar { position: fixed; right: 18px; bottom: 64px; z-index: 999;
   display: flex; align-items: center; gap: 8px; font-family: var(--sans);
   font-size: 13px; color: var(--ink-soft); background: #fff;
   border: 1px solid var(--ochre-line); border-radius: 10px;

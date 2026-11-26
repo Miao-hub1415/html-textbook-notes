@@ -336,8 +336,7 @@
     ensureBubbles();
     nEl.textContent = '待发 ' + pending.length;
     sendBtn.textContent = '发送全部' + (pending.length ? ' (' + pending.length + ')' : '');
-    var nav = document.querySelector('.book-footer .nav');
-    if (nav) nav.textContent = '段落数 ' + nodes.length + ' · 批注 ' + total + ' · 待发 ' + pending.length + ' · 已处理 ' + done;
+    /* 不要覆盖 .book-footer .nav：它承载上一章 / 下一章链接。 */
     if (cardPid) updateCard();
   }
 
