@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>章节标题 · 笔记标题</title>
+<link rel="stylesheet" href="../assets/css/textbook.css">
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+<div class="page">
+
+<header class="book-header">
+  <span class="book-name">笔记标题</span>
+  <span>第 NN 章</span>
+</header>
+
+<div class="chapter-head">
+  <div class="chapter-num">NN</div>
+  <div class="chapter-meta">
+    <div class="chapter-kicker">CHAPTER NN</div>
+    <h1 class="chapter-title">章节标题</h1>
+    <p class="chapter-lead">一句话说明本章要解决什么问题。</p>
+  </div>
+</div>
+<div class="chapter-rule"></div>
+
+<h2 class="section"><span class="sec-num">1.1</span>小节标题</h2>
+
+<p>正文。行内公式写成 $H/h = 4 n^T E_C n$。</p>
+
+<div class="formula">
+\[
+H/h = 4 n^T E_C n - \sum_j E_{J,j}\cos(\phi_a-\phi_b-2\pi f_j)
+\]
+</div>
+
+<div class="box definition">
+  <div class="box-title">定义</div>
+  <p>定义内容。</p>
+</div>
+
+<div class="box theorem">
+  <div class="box-title">结论</div>
+  <p>结论内容。</p>
+</div>
+
+<div class="example">
+  <div class="ex-head">例 1.1　示例标题</div>
+  <div class="ex-body"><p>题目。</p></div>
+  <div class="solution"><span class="sol-label">解</span>解答。</div>
+</div>
+
+<div class="summary">
+  <div class="summary-title">本章小结</div>
+  <ul>
+    <li>要点一。</li>
+    <li>要点二。</li>
+  </ul>
+</div>
+
+<footer class="book-footer">
+  <div class="nav">
+    <a href="NN-prev.html">← 上一章</a>
+    <a href="../index.html">目录</a>
+    <a href="NN-next.html">下一章 →</a>
+  </div>
+  <div>cQED · v0.1</div>
+</footer>
+
+</div>
+<script src="../assets/js/review.js"></script>
+<script src="../assets/js/numbering.js"></script>
+</body>
+</html>
